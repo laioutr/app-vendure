@@ -12,7 +12,7 @@ laioutrrc.laioutr.projectSecretKey = false;
 
 export default defineNuxtConfig({
   // The app goes first, as a storefront installs its apps: frontend-core collects their image providers once, after them.
-  modules: [srcModule, '@pinia/nuxt', '@laioutr-core/frontend-core', '@laioutr-app/ui', '@laioutr-core/orchestr', '@laioutr-core/devtools'],
+  modules: [srcModule, '@laioutr-core/frontend-core', '@laioutr-app/ui', '@laioutr-core/orchestr', '@laioutr-core/devtools'],
   alias: {
     '@laioutr/app-vendure': fileURLToPath(new URL('../src', import.meta.url)),
   },
