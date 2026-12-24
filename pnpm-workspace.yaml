@@ -8,3 +8,7 @@ onlyBuiltDependencies:
   - sharp
   - unrs-resolver
   - vue-demi
+
+# Vite 6.4.5 and later make the vite-node server of Nuxt 3.16 answer 403 in `nuxi dev`. Remove with the Nuxt 4 upgrade.
+overrides:
+  vite: 6.4.3
